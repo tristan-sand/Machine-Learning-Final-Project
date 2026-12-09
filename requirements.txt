@@ -1,0 +1,13 @@
+# Python 3.10, 3.11 or 3.12 recommended
+numpy>=1.24,<2
+pandas>=2.0
+matplotlib>=3.7
+opencv-python>=4.8
+scikit-learn>=1.3
+joblib>=1.3
+tqdm>=4.65
+autograd>=1.6
+# Camera_Reader.py uses the legacy mp.solutions.hands API, which newer releases removed
+mediapipe==0.10.14
+# only needed to open the notebook
+jupyter>=1.0
